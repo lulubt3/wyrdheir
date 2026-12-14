@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --charcoal: #14110F;
+    --oxblood: #5A1620;
+    --moss: #2F3E2C;
+    --gold: #C9A227;
+    --bone: #E8E0D0;
+    --headings: "Cormorant Garamond", serif;
+    --body: "EB Garamond", serif;
+    --ui: "Inter", sans-serif;
+}
+
+body {
+background-color: var(--charcoal);
+color: var(--gold);
+text-align: center;
+}
+
+.logovv {
+   max-width: 60%;
+   height: auto;
+}
+/* Logo and big headlines: Cormorant Garamond, semibold, wide letter-spacing, all caps
+Section headings: Cormorant Garamond, sentence case
+Body text: EB Garamond or Lora at 18px+, since small serifs on dark backgrounds get hard to read
+UI (menus, buttons, labels): Inter */
+
